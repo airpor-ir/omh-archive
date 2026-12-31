@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "IRB980": {
+      "flight_number": "IRB980",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "QSM1277": {
+      "flight_number": "QSM1277",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "QSM1276": {
+      "flight_number": "QSM1276",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB981": {
+      "flight_number": "IRB981",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

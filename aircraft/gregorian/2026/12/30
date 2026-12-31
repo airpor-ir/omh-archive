@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "ISP1832": {
+      "flight_number": "ISP1832",
+      "registration": "EP-JIB",
+      "type": "B733",
+      "icao24": "732922",
+      "tracked_from": "2026-12-30T23:25:42+03:30",
+      "tracked_to": "2026-12-30T23:25:42+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "ISP1833": {
+      "flight_number": "ISP1833",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
