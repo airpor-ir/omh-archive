@@ -109,15 +109,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T12:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T13:20:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست13:20 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -125,7 +128,44 @@
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T13:32:12+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T13:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست13:20 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRB9747": {
       "flight_number": "IRB9747",
