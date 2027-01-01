@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "NSN4618": {
+      "flight_number": "NSN4618",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "NSN4619": {
+      "flight_number": "NSN4619",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
