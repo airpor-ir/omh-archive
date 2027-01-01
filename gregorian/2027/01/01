@@ -19,12 +19,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست16:05 | دریافت بار"
+        "fa": "نشست16:05 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -68,6 +68,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T18:01:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست16:05 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست16:05 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     }
@@ -86,15 +111,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T17:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+      "actual": "2027-01-01T17:05:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پروازکرد17:05"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -135,6 +160,39 @@
             "check_in_text": [
               null,
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T18:01:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T17:05:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد17:05"
+              }
             ]
           }
         }
