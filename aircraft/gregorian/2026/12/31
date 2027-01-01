@@ -21,9 +21,31 @@
       "sources": [
         "board THR"
       ]
+    },
+    "IRB9747": {
+      "flight_number": "IRB9747",
+      "registration": "EP-MDQ",
+      "type": "A320",
+      "icao24": "733491",
+      "tracked_from": "2026-12-31T14:32:49+03:30",
+      "tracked_to": "2026-12-31T14:32:49+03:30",
+      "sources": [
+        "flightradar24"
+      ]
     }
   },
   "departures": {
+    "IRB9746": {
+      "flight_number": "IRB9746",
+      "registration": "EP-MDQ",
+      "type": "A320",
+      "icao24": "733491",
+      "tracked_from": "2026-12-31T10:20:00+03:30",
+      "tracked_to": "2026-12-31T12:49:56+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "QSM1276": {
       "flight_number": "QSM1276",
       "registration": "EP-FQJ",
